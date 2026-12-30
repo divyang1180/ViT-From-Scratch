@@ -1,0 +1,28 @@
+# Dataset (auto-downloaded by train.py; exceeds GitHub 100 MB limit)
+data/
+
+# Presentation files (excluded from portfolio repo)
+*.pptx
+build_presentation.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Microsoft Office temporary lock files
+~$*.pptx
+~$*.docx
+~$*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
